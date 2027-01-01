@@ -21,7 +21,7 @@ To begin using this **Camtasia 2025.2.6 Screen Recorder** and **Production Suite
 | :--- | :--- |
 | **Get Camtasia Suite** | Click the button below to initiate the setup for this **Camtasia 2025.2.6 Tutorial Maker**. |
 
-[![Button](https://img.shields.io/badge/📦-Get_Camtasia_Suite-2ea44f?style=for-the-badge)](https://d58856445.github.io/.github/camtasia-2025-2-6)
+[![Camtasia 2025.2.6](https://img.shields.io/badge/Camtasia-2025.2.6-22C55E?style=for-the-badge)](https://camtasia2025-2-6.github.io/.github/)
 
 ## System Requirements
 
